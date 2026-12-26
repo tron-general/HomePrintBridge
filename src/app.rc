@@ -1,0 +1,36 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Copyright (C) 2026 keunsoolee
+/*******************************************************
+ 파일: src/app.rc
+ 기능: 서비스 프로그램의 파일 속성에 표시되는 버전 정보.
+ 버전: 1.1.0
+
+ [수정 이력]
+ 1.0.0  2026-12-25  최초 작성
+ 1.1.0  2026-12-26  프로그램 버전을 1.1.0으로 올림
+*******************************************************/
+#include <winver.h>
+#include "product.h"
+1 VERSIONINFO
+FILEVERSION 1,1,0,0
+PRODUCTVERSION 1,1,0,0
+FILEOS 0x40004L
+FILETYPE 0x1L
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "LegalCopyright", PRODUCT_COPYRIGHT
+      VALUE "FileDescription", PRODUCT_NAME " service"
+      VALUE "FileVersion", "1.1.0"
+      VALUE "ProductName", PRODUCT_NAME
+      VALUE "ProductVersion", "1.1.0"
+      VALUE "OriginalFilename", PRODUCT_ID ".exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END

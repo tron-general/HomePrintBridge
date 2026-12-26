@@ -1,0 +1,38 @@
+# 빌드 결과
+build/
+# 배포하는 설치 파일과 MD5만 올림
+dist/*
+!dist/HomePrintBridge_Setup_1.1.0.exe
+!dist/HomePrintBridge_Setup_1.1.0.exe.md5
+*.pdb
+__pycache__/
+
+# 디버깅 폴더: 설정과 예제 문서만 공개하고 로그, 스풀, 인쇄 결과는 제외
+debug/*
+!debug/config.ini
+!debug/sample.pdf
+!debug/lan/
+debug/lan/*
+!debug/lan/config.ini
+*.log
+*.log.old
+*.dat
+status.txt*
+mdns_names.txt
+disabled
+
+# 재배포 허락 문구가 없는 문서. Docs/README.md의 공식 링크로 받을 것
+Docs/apple-bonjour-printing-*.pdf
+
+# 개인 설정과 비밀 정보
+*.user
+.vs/
+.env
+*.pfx
+*.p12
+*.key
+
+# 개발용 폴더: PC에만 두고 저장소에는 넣지 않음
+/tests/
+/debug/
+/.vscode/
