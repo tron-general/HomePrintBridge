@@ -1,4 +1,8 @@
-# 참고 표준 문서
+# 문서
+
+- [HomePrintBridge_Manual_ko.pdf](HomePrintBridge_Manual_ko.pdf): 그림으로 보는 사용설명서 (글꼴: IBM Plex Sans KR, Noto Sans KR. SIL Open Font License 1.1)
+
+## 참고 표준 문서
 
 이 프로젝트는 아래 공개 표준을 기준으로 구현했습니다. 각 문서의 저작권은 발행 기관에 있습니다.
 

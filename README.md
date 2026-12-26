@@ -5,6 +5,8 @@ C++와 Windows 내장 기능만 사용하며 다른 런타임을 설치할 필�
 
 ## 설치
 
+그림을 보며 따라 하려면 [사용설명서 (PDF)](Docs/HomePrintBridge_Manual_ko.pdf)를 보세요.
+
 [HomePrintBridge_Setup_1.1.0.exe](dist/HomePrintBridge_Setup_1.1.0.exe)를 내려받아 실행하면 서비스 등록, 자동 시작, 방화벽 규칙(같은 네트워크만 허용)까지 처리됩니다.
 Windows 10 1809 이상 64비트가 필요합니다. PC와 아이폰은 같은 네트워크(공유기)에 있어야 합니다.
 
@@ -113,7 +115,7 @@ Visual Studio 2022(C++)와 Inno Setup 6이 필요합니다.
 | src/datadir.cpp, src/upgrade.cpp | 데이터 폴더 준비와 권한 확인 |
 | tray/ | 알림 영역 아이콘, 켜기/끄기 창, 기기 목록 창, 프린터 설정 창 |
 | installer/ | Inno Setup 설치 스크립트 |
-| Docs/ | 참고한 공개 표준 문서 |
+| Docs/ | 사용설명서, 참고한 공개 표준 문서 |
 
 소스 주석에 나오는 `tests`, `.vscode`는 개발용 폴더로, 이 저장소에는 넣지 않았습니다.
 
