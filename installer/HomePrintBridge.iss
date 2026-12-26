@@ -3,18 +3,19 @@
 ; **************************************************************************************
 ; 파일: installer/HomePrintBridge.iss
 ; 기능: 설치 파일을 만드는 Inno Setup 스크립트. 파일 복사, 서비스 등록, 제거를 처리한다.
-; 버전: 1.1.0
+; 버전: 1.1.1
 ;
 ; [수정 이력]
 ; 1.0.0  2026-12-25  최초 작성
 ; 1.1.0  2026-12-26  프로그램 버전을 1.1.0으로 올림
 ;                    [UninstallDelete]: 제거할 때 기기 목록(devices.ini) 삭제
+; 1.1.1  2026-12-26  SourceUrl: 공개 저장소 주소 입력
 ; **************************************************************************************
 #define AppVer "1.1.0"
 #define AppCopyright "Copyright (C) 2026 keunsoolee"
 #define AppPublisher "keunsoolee"
 ; 공개 저장소 주소. 비어 있으면 설치 정보에 넣지 않는다 (src/product.h의 PRODUCT_SOURCE_URL과 같게)
-#define SourceUrl ""
+#define SourceUrl "https://github.com/tron-general/HomePrintBridge"
 #define AppGuid "{7B1D0E52-93C4-4C0B-8A57-2E6F4D19A8C3}"
 #define AppName "HomePrint Bridge"
 #define AppId2 "HomePrintBridge"

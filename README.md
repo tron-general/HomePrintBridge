@@ -8,11 +8,9 @@ C++와 Windows 내장 기능만 사용하며 다른 런타임을 설치할 필�
 [HomePrintBridge_Setup_1.1.0.exe](dist/HomePrintBridge_Setup_1.1.0.exe)를 내려받아 실행하면 서비스 등록, 자동 시작, 방화벽 규칙(같은 네트워크만 허용)까지 처리됩니다.
 Windows 10 1809 이상 64비트가 필요합니다. PC와 아이폰은 같은 네트워크(공유기)에 있어야 합니다.
 
-내려받은 파일이 손상되지 않았는지는 PowerShell에서 MD5로 확인할 수 있습니다. 아래 값과 같아야 합니다([MD5 파일](dist/HomePrintBridge_Setup_1.1.0.exe.md5)).
+내려받은 파일이 손상되지 않았는지는 PowerShell에서 MD5로 확인할 수 있습니다. 결과가 [MD5 파일](dist/HomePrintBridge_Setup_1.1.0.exe.md5)의 값과 같아야 합니다.
 
     Get-FileHash .\HomePrintBridge_Setup_1.1.0.exe -Algorithm MD5
-
-    BABF0A3497FD0DC0F394C36C3BE214A5
 
 - 켜기/끄기: 화면 오른쪽 아래 알림 영역의 프린터 아이콘을 누르면 창이 열립니다. 아이콘이 안 보이면 `^`(숨겨진 아이콘)를 누르세요.
 - 상태 확인: 시작 메뉴의 "프린터 공유 상태 보기" 또는 http://localhost:631/
